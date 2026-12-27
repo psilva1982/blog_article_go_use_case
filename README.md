@@ -1,6 +1,6 @@
 # Use case in Go
 
-Code for the article "Use case em Go: a regra fica atrás do balcão", published in Portuguese on the blog Notas de Campo.
+Code for the article "Use case em Go: a regra fica atrás do balcão", published in Portuguese on the blog psilva1982.dev.
 
 A service that lends books, with the business rule kept apart from HTTP and storage. It uses Go 1.27 and only the standard library. It also works from Go 1.22 on, if you adjust the `go` line in `go.mod`.
 
